@@ -21,8 +21,6 @@
   },
   "scripts": {
     "dev": "yarn --cwd server/ dev",
-    "build": "yarn --cwd server/ build",
-    "start": "yarn --cwd server/ start",
-    "export": "yarn --cwd server/ export"
+    "build": "yarn --cwd server/ build"
   }
 }

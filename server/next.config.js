@@ -6,12 +6,10 @@ const basePath = contributorsConfig.basePath || '';
 
 const nextConfig = {
   basePath,
+  output: 'export',
   reactStrictMode: true,
   images: {
     domains: ['avatars.githubusercontent.com'],
-  },
-  experimental: {
-    esmExternals: 'loose',
   },
 };
 

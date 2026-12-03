@@ -40,9 +40,7 @@ export default function ContributorCommits({ authorCommits, author }) {
   return (
     <div className="container mx-auto">
       <Head>
-        <title>
-          {contributorsConfig.siteMetadata.title} - {author.login}
-        </title>
+        <title>{`${contributorsConfig.siteMetadata.title} - ${author.login}`}</title>
       </Head>
       <SectionHeader
         backButtonLink={contributorsConfig.basePath}

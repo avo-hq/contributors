@@ -13,6 +13,8 @@ export const getParsedDate = date => {
     return '';
   }
 
-  const parsedDate = format(parseISO(date), 'MMM dd, yyyy');
+  // The UTC day, so the HTML built in CI and a browser in another time zone
+  // render the same text; React 18 fails hydration on a mismatch.
+  const parsedDate = format(parseISO(date.slice(0, 10)), 'MMM dd, yyyy');
   return parsedDate;
 };
